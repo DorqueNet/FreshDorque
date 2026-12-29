@@ -44,7 +44,7 @@
         "drupal/scheduler": "^2.2",
         "drupal/views_bulk_operations": "^4.3",
         "drush/drush": "^13.3",
-        "oomphinc/composer-installers-extender": "^2.0"
+        "mnsami/composer-custom-directory-installer": "^2.3"
     },
     "conflict": {
         "drupal/drupal": "*"
@@ -58,7 +58,7 @@
             "dealerdirect/phpcodesniffer-composer-installer": true,
             "drupal/core-composer-scaffold": true,
             "drupal/core-project-message": true,
-            "oomphinc/composer-installers-extender": true,
+            "mnsami/composer-custom-directory-installer": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true
         },
